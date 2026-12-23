@@ -1,0 +1,1 @@
+import{g as r,S as t}from"./ScrollTrigger.C8IefbVz.js";import{m as e}from"./env.BKlmAvWq.js";import{s as i}from"./smooth.CtyytEDG.js";r.registerPlugin(t);const o=document.querySelector("[data-footer-mark]");o&&(e?r.fromTo(o,{"--fill":"0%"},{"--fill":"100%",ease:"none",scrollTrigger:{trigger:o,start:"top bottom",end:"bottom bottom",scrub:i}}):o.style.setProperty("--fill","100%"));

@@ -1,1 +1,0 @@
-import{g as t,S as o,m as e}from"./env.QelP3Cy3.js";t.registerPlugin(o);const r=document.querySelector("[data-footer-mark]");r&&(e?t.fromTo(r,{"--fill":"0%"},{"--fill":"100%",ease:"none",scrollTrigger:{trigger:r,start:"top bottom",end:"bottom bottom",scrub:!0}}):r.style.setProperty("--fill","100%"));
